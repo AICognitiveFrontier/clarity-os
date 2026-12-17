@@ -4,31 +4,31 @@ Original research and related writings by Barbara Roy, published through *The AI
 
 1. **The Cognitive System vs. the LLM**  
    *The AI Cognitive Frontier Newsletter*  
-   https://<scrubbed-url-domain>/pulse/cognitive-system-vs-llm-barbara-roy-rsdtc
+   [Read publication](<scrubbed-url-domain>)
 
 2. **What a Cognitive OS Does That an LLM Cannot**  
    *The AI Cognitive Frontier Newsletter*  
-   https://<scrubbed-url-domain>/pulse/what-cognitive-os-does-llm-cannot-barbara-roy-hdodc
+   [Read publication](<scrubbed-url-domain>)
 
 3. **Architecture of a Cognitive System (with diagrams)**  
    *The AI Cognitive Frontier Newsletter*  
-   https://<scrubbed-url-domain>/pulse/architectureofacognitivesystem-diagrams-barbara-roy-ebfbc
+   [Read publication](<scrubbed-url-domain>)
 
 4. **The Linguistic Engine and the Cognitive System: Where This Work Actually Began**  
    *The AI Cognitive Frontier Substack*  
-   https://<scrubbed-url-domain>/p/the-linguistic-engine-and-the-cognitive?r=550815&utm_campaign=post-expanded-share&utm_medium=web
+   [Read publication](<scrubbed-url-domain>)
 
 5. **Clarity OS™—An Operating System That Thinks Like Me**  
    *The AI Cognitive Frontier Substack*  
-   https://<scrubbed-url-domain>/p/clarity-osan-operating-system-that?r=550815&utm_campaign=post-expanded-share&utm_medium=web
+   [Read publication](<scrubbed-url-domain>)
 
 6. **Origin Stories from the AI Cognitive Frontier**  
    *The AI Cognitive Frontier Substack*  
-   https://<scrubbed-url-domain>/p/origin-stories-from-the-ai-cognitive?r=550815&utm_campaign=post-expanded-share&utm_medium=web
+   [Read publication](<scrubbed-url-domain>)
 
 ## Related resources
 
-- [The AI Cognitive Frontier LinkedIn newsletter](https://<scrubbed-url-domain>/newsletters/the-ai-cognitive-frontier-7467959701964697600/)
+- [The AI Cognitive Frontier LinkedIn newsletter](<scrubbed-url-domain>)
 - [ClarityOS™ cognitive architecture diagrams](../diagrams/README.md)
 
 © 2026 Barbara Roy. All rights reserved.
