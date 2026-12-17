@@ -2,8 +2,6 @@
 
 This folder documents the three canonical diagrams introduced in *The AI Cognitive Frontier* newsletter, Edition #3: **The Architecture of a Cognitive System**.
 
-[Read the original newsletter](https://<scrubbed-url-domain>/pulse/architectureofacognitivesystem-diagrams-barbara-roy-ebfbc)
-
 ### 1. AI Industry Current Mental Model vs. Actual Cognitive Architecture
 
 Illustrates the gap between the prevailing model-centric view and the layered architecture proposed for cognition. Shows how reasoning emerges from structure, not from the model alone.
