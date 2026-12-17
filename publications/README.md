@@ -4,7 +4,7 @@ Original research and related writings by Barbara Roy, published through *The AI
 
 1. **The Cognitive System vs. the LLM**  
    *The AI Cognitive Frontier Newsletter*  
-   [Read publication](<scrubbed-url-domain>)
+   [Read publication](https://www.linkedin.com/pulse/cognitive-system-vs-llm-barbara-roy-rsdtc)
 
 2. **What a Cognitive OS Does That an LLM Cannot**  
    *The AI Cognitive Frontier Newsletter*  
